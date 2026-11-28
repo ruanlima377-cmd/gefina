@@ -7,7 +7,7 @@ import {
 
 const router = Router();
 
-router.get('/api/invoices', (_request, response) => {
+router.get('/', (_request, response) => {
   const invoices = findAllInvoices();
   
   response.status(200).json(invoices);

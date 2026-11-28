@@ -17,6 +17,7 @@ export default function InvoicePage() {
                 const response = await fetch('/api/invoices');
                 const datas = await response.json();
                 setInvoices(datas);
+                console     
             } catch {
                 console.log('Não foi possível obter relação de faturas.');
             } finally {
