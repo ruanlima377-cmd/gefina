@@ -13,7 +13,7 @@ router.get('/api/invoices', (_request, response) => {
   response.status(200).json(invoices);
 });
 
-router.get('/api/invoices/:id', (request, response) => {
+router.get('/:id', (request, response) => {
   const id = Number(request.params.id);
 
   const invoice = findAllInvoiceById(id);
